@@ -56,9 +56,9 @@ Most to-do apps treat tasks as one-off items. Building habits needs something di
 |:---:|:---:|:---:|
 | ![Onboarding](screenshots/onboarding.jpg) | ![Home](screenshots/home.jpg) | ![Timeline](screenshots/timeline.jpg) |
 
-| Create Routine | Statistics | Focus Mode |
-|:---:|:---:|:---:|
-| ![Create](screenshots/create.jpg) | ![Stats](screenshots/stats.jpg) | ![Focus](screenshots/focus.jpg) |
+| Create Routine | Statistics
+|:---:|:---:|
+| ![Create](screenshots/create.jpg) | ![Stats](screenshots/stats.jpg)
 
 | Settings | Dark Mode |
 |:---:|:---:|
